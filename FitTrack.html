@@ -1,0 +1,257 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>FitTrack Pro</title>
+
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <!-- Container -->
+    <div class="container">
+      <!-- Header -->
+      <div class="header">
+        <div class="part-1">
+          <span>💪</span>
+          <h1>FitTrack Pro</h1>
+        </div>
+        <div class="part-2">
+          <p class="count-p" >🔥 7 Day Streak</p>
+          <span class="emoji">😊</span>
+        </div>
+      </div>
+
+      <!-- Stat Cards -->
+      <div class="stat-card">
+        <div class="stat-label">7 Day Streak</div>
+        <div class="stat-value stat-streak">24</div>
+        <div class="stat-trend">Keep going!</div>
+      </div>
+
+      <div class="stat-card">
+        <div class="stat-label">Total Workouts</div>
+        <div class="stat-value stat-workout">3240</div>
+        <div class="stat-trend">Great progress</div>
+      </div>
+
+      <div class="stat-card">
+        <div class="stat-label">Calories Burned</div>
+        <div class="stat-value stat-calory">420</div>
+        <div class="stat-trend">Amazing!</div>
+      </div>
+
+      <!-- CTA Banner -->
+      <div class="cta-banner">
+        <div class="cta-content">
+          <h2>Ready to Crush Your Goals?</h2>
+          <p>Track your progress and stay motivated every moment</p>
+          <button class="cta-button">Get Motivated</button>
+        </div>
+      </div>
+
+      <!-- Workouts Section -->
+      <div class="workouts-section">
+        <h2 class="workouts-header">Today's Workouts</h2>
+        <div class="workouts-grid">
+          <div
+            class="workout-card"
+            data-id="1"
+            data-title="workout-title"
+            data-time="workout-meta"
+          >
+            <div class="workout-category">STRENGTH</div>
+            <div class="workout-title">Push-Up Challenge</div>
+            <div class="workout-description">
+              Build upper body strength with progressive push-up variations
+            </div>
+            <hr class="workout-hr" />
+            <div class="workout-meta">
+              <span>⏱ 15 mins</span>
+              <span>🔥 85 cal</span>
+              <button class="workout-activation" data-workout="85">
+                Active
+              </button>
+            </div>
+          </div>
+
+          <div
+            class="workout-card"
+            data-id="2"
+            data-title="workout-title"
+            data-time="workout-meta"
+          >
+            <div class="workout-category">CARDIO</div>
+            <div class="workout-title">High-Intensity Sprints</div>
+            <div class="workout-description">
+              Boost your metabolism with intense interval sprints
+            </div>
+            <hr class="workout-hr" />
+            <div class="workout-meta">
+              <span>⏱ 20 mins</span>
+              <span>🔥 220 cal</span>
+              <button class="workout-activation" data-workout="220">
+                Active
+              </button>
+            </div>
+          </div>
+
+          <div
+            class="workout-card"
+            data-id="3"
+            data-title="workout-title"
+            data-time="workout-meta"
+          >
+            <div class="workout-category">CORE</div>
+            <div class="workout-title">Abs Destroyer</div>
+            <div class="workout-description">
+              Target your core with planks, crunches, and leg raises
+            </div>
+            <hr class="workout-hr" />
+            <div class="workout-meta">
+              <span>⏱ 12 mins</span>
+              <span>🔥 65 cal</span>
+              <button class="workout-activation" data-workout="65">
+                Active
+              </button>
+            </div>
+          </div>
+
+          <div
+            class="workout-card"
+            data-id="4"
+            data-title="workout-title"
+            data-time="workout-meta"
+          >
+            <div class="workout-category">FLEXIBILITY</div>
+            <div class="workout-title">Yoga Flow Session</div>
+            <div class="workout-description">
+              Improve flexibility and reduce stress with mindful movements
+            </div>
+            <hr class="workout-hr" />
+            <div class="workout-meta">
+              <span>⏱ 30 mins</span>
+              <span>🔥 120 cal</span>
+              <button class="workout-activation" data-workout="120">
+                Active
+              </button>
+            </div>
+          </div>
+
+          <div
+            class="workout-card"
+            data-id="5"
+            data-title="workout-title"
+            data-time="workout-meta"
+          >
+            <div class="workout-category">STRENGTH</div>
+            <div class="workout-title">Leg Day Power</div>
+            <div class="workout-description">
+              Squat, lunge, and jump your way to stronger legs
+            </div>
+            <hr class="workout-hr" />
+            <div class="workout-meta">
+              <span>⏱ 25 mins</span>
+              <span>🔥 180 cal</span>
+              <button class="workout-activation" data-workout="180">
+                Active
+              </button>
+            </div>
+          </div>
+
+          <div
+            class="workout-card"
+            data-id="6"
+            data-title="workout-title"
+            data-time="workout-meta"
+          >
+            <div class="workout-category">CARDIO</div>
+            <div class="workout-title">Jump Rope Blitz</div>
+            <div class="workout-description">
+              Quick and effective cardio to get your heart pumping
+            </div>
+            <hr class="workout-hr" />
+            <div class="workout-meta">
+              <span>⏱ 10 mins</span>
+              <span>🔥 140 cal</span>
+              <button class="workout-activation" data-workout="140">
+                Active
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Activity Feed -->
+      <div class="activity-feed">
+        <div class="feed-banner">
+          <div class="feed-box">
+            <p>TOTAL REPS COMPLETED</p>
+            <p class="count" data-workout="156">156</p>
+          </div>
+        </div>
+
+        <div class="feed-box-2">
+          <div class="feed-header">
+            <span class="feed-icon">📊</span>
+            <h2 class="feed-title">Activity Feed</h2>
+          </div>
+
+          <div class="feed-item">
+            <div class="feed-content">
+              <div class="feed-text">
+                ✅ Completed Push-Up Challenge - 25 reps!
+              </div>
+              <div class="feed-time">2 hours ago</div>
+            </div>
+          </div>
+
+          <div class="feed-item">
+            <div class="feed-content">
+              <div class="feed-text">
+                🔥 Streak increased to 7 days!- Keep it up!
+              </div>
+              <div class="feed-time">5 hours ago</div>
+            </div>
+          </div>
+
+          <div class="feed-item">
+            <div class="feed-content">
+              <div class="feed-text">
+                ✅ Completed High-Intensity Sprints - 15 reps!
+              </div>
+              <div class="feed-time">Yesterday</div>
+            </div>
+          </div>
+
+          <div class="feed-item">
+            <div class="feed-content">
+              <div class="feed-text">💪 You are stronger than you think!</div>
+              <div class="feed-time">Yesterday</div>
+            </div>
+          </div>
+
+          <div class="feed-item">
+            <div class="feed-content">
+              <div class="feed-text">
+                ✅ Completed Yoga Flow Session - 30 minutes!
+              </div>
+              <div class="feed-time">2 days ago</div>
+            </div>
+          </div>
+
+          <div class="feed-item">
+            <div class="feed-content">
+              <div class="feed-text">
+                🎉 Welcome to FitTrack Pro! Start your fitness journey!
+              </div>
+              <div class="feed-time">1 week ago</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <script type="text/javascript" src="script.js"></script>
+  </body>
+</html>
